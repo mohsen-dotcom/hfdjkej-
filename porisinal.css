@@ -1,0 +1,49 @@
+body{
+    font-family: "tahoma", 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f6fa;
+    margin: 0;
+    padding: 0;
+}
+.cv-container{
+    width: 60%;
+    margin: 40px auto;
+    background-color: white;
+    padding: 20px 30px ;
+    border-radius: 12px;
+    box-shadow: 0 0 12px rgb(0, 0, 0, 0.1);
+direction: rtl;
+}
+header{
+    text-align: center;
+    border-bottom: 12px solid #ddd;
+    padding-bottom: 10px;
+
+}
+header h1{
+    margin: 0;
+    color: #0078ff;
+}
+header p{
+    color: #555;
+    font-weight: bold;
+}
+section{
+    margin-top: 20px;
+}
+section h2{
+    color: #0078ff;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 5px;
+}
+ul{
+    list-style-type: none;
+    padding: 0;
+}
+ul li::before{
+content: " . ";
+color: #0078ff;
+font-size: 18px;
+}
+.skills ul li, .content ul li{
+margin-bottom: 5px;
+}
